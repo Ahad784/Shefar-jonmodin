@@ -1107,8 +1107,10 @@
 
         <!-- 3D Mail Card -->
         <div class="boxMail">
-            <i class="fa-solid fa-xmark"></i>
-            <div class="boxMail-container">
+    <!-- Updated Close Button -->
+    <i class="fa-solid fa-xmark" onclick="this.parentElement.classList.remove('active');" style="z-index: 9999999; position: absolute; top: 30px; right: 40px; cursor: pointer; font-size: 35px; color: white;"></i>
+    
+    <div class="boxMail-container">
                 <div class="card1">
                     <div class="userImg">
                         <img src="./images/761041873_1008071632247991_670232183811471145_n.jpg" alt="">
